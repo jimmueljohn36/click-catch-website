@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Click & Catch | Digital Token-Based Claw Machine</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+color:#37474F;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(135deg,#37474F,#263238);
+color:white;
+text-align:center;
+padding:100px 20px;
+}
+
+.hero h1{
+font-size:3rem;
+font-weight:700;
+}
+
+.hero p{
+font-size:1.2rem;
+color:#00E5FF;
+}
+
+.hero img{
+max-width:320px;
+border-radius:15px;
+margin:30px 0;
+}
+
+.cta-btn{
+background:#00E5FF;
+padding:14px 35px;
+border-radius:40px;
+font-weight:600;
+text-decoration:none;
+color:#37474F;
+}
+
+.cta-btn:hover{
+background:white;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 20px;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-weight:700;
+}
+
+/* ABOUT */
+
+.about{
+background:#ECEFF1;
+}
+
+/* FEATURES */
+
+.feature-box{
+text-align:center;
+padding:25px;
+background:white;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+height:100%;
+}
+
+.feature-icon{
+font-size:40px;
+color:#00B0FF;
+margin-bottom:15px;
+}
+
+/* PRODUCTS */
+
+.products{
+background:#F8F9FA;
+}
+
+.product-card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+}
+
+.product-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+/* PRICING */
+
+.price-card{
+text-align:center;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+background:white;
+}
+
+.price{
+font-size:40px;
+font-weight:700;
+color:#00B0FF;
+}
+
+/* CONTACT */
+
+.contact{
+background:#37474F;
+color:white;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:none;
+border-radius:5px;
+}
+
+.social i{
+font-size:25px;
+margin:10px;
+color:#00E5FF;
+}
+
+.logo{
+width:120px;
+margin-bottom:15px;
+}
+
+@media(max-width:768px){
+.logo{
+width:90px;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- MAIN SECTION -->
+
+<section class="hero">
+
+<img src="logoclickncatch.jpg" class="logo" alt="Click & Catch Logo">
+
+<h1>Click & Catch</h1>
+
+<p>Play the Claw Machine. Catch a Prize. Create Your Charm.</p>
+
+<img src="token.png" class="hero-img">
+
+<br>
+
+<a href="#pricing" class="cta-btn">Claim Your Token</a>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<div class="container">
+
+<h2 class="section-title">About Click & Catch</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<p>
+Click & Catch is an interactive campus reward booth that combines a digital token system with a physical claw machine containing capsule prizes.
+</p>
+
+<p>
+Students first claim digital tokens from the Click & Catch website. These tokens are verified by booth staff before activating the claw machine where students try to win exciting capsule prizes.
+</p>
+
+<p>
+Prizes include sticker packs, USB plugs, crochet cable ties, mini stationery items, and a special capsule labeled “Custom Phone Charm”.
+</p>
+
+</div>
+
+<div class="col-md-6">
+
+<h5>Problem We Solve</h5>
+
+<p>
+Many campus booths fail to engage students because they only display products without interactive experiences.
+</p>
+
+<p>
+Click & Catch solves this by combining digital engagement with a fun claw machine game and instant prize redemption.
+</p>
+
+<h5>Target Market</h5>
+
+<p>
+College students aged 17–22 who enjoy interactive experiences, small accessories, and personalized items.
+</p>
+
+<h5>Unique Selling Proposition</h5>
+
+<p>
+Students can win customizable phone charms assembled on-site while everyone receives a consolation prize even if they do not win a capsule.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Features</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="feature-box">
+
+<div class="feature-icon">
+<i class="fas fa-gamepad"></i>
+</div>
+
+<h5>Claw Machine Game</h5>
+
+<p>Students play a real claw machine to win capsule prizes.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-box">
+
+<div class="feature-icon">
+<i class="fas fa-mobile-alt"></i>
+</div>
+
+<h5>Digital Tokens</h5>
+
+<p>Claim tokens online and redeem them instantly at the booth.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-box">
+
+<div class="feature-icon">
+<i class="fas fa-gift"></i>
+</div>
+
+<h5>Exciting Prizes</h5>
+
+<p>Win sticker packs, USB plugs, charms, and mini accessories.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-box">
+
+<div class="feature-icon">
+<i class="fas fa-star"></i>
+</div>
+
+<h5>Custom Phone Charm</h5>
+
+<p>Win the charm capsule and create your own phone accessory.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FEATURED PRIZES -->
+
+<section class="products">
+
+<div class="container">
+
+<h2 class="section-title">Featured Prizes</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="product-card">
+
+<img src="ccp1.jpg">
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="product-card">
+
+<img src="ccp2.jpg">
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="product-card">
+
+<img src="ccp3.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section id="pricing">
+
+<div class="container">
+
+<h2 class="section-title">Pricing</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="price-card">
+
+<h4>Single Token</h4>
+
+<p class="price">₱40</p>
+
+<p>1 chance to play the claw machine</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="price-card">
+
+<h4>Popular Package</h4>
+
+<p class="price">₱50</p>
+
+<p>Best value for students</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="price-card">
+
+<h4>Premium Play</h4>
+
+<p class="price">₱60</p>
+
+<p>More chances to win prizes</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+<div class="container">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<form>
+
+<input type="text" placeholder="Name">
+
+<input type="email" placeholder="Email">
+
+<textarea rows="4" placeholder="Message"></textarea>
+
+<button class="cta-btn">Send Message</button>
+
+</form>
+
+</div>
+
+<div class="col-md-6">
+
+<p>Email: clickcatch@gmail.com</p>
+
+<p>Phone: 0912-345-6789</p>
+
+<p>Location: Sariaya Quezon</p>
+
+<div class="social">
+
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-tiktok"></i>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
